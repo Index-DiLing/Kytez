@@ -1,0 +1,30 @@
+# Device Packs (large binaries, re-import via EIDE)
+**/.pack/
+*.pack
+
+# Build outputs
+**/build/
+**/bin/
+**/obj/
+**/out/
+*.axf
+*.bin
+*.elf
+*.hex
+*.map
+*.s19
+*.lnp
+*.htm
+*.o
+*.d
+
+# EIDE temporary & user-specific files
+**/.eide/log/
+**/.eide.usr.ctx.json
+**/.settings/
+*.ept
+*.eide-template
+
+# VS Code user-specific debug / local cache
+**/.vscode/launch.json
+**/.cache/
